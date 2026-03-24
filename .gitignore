@@ -1,0 +1,19 @@
+# 環境変数・機密情報
+.env
+.env.*
+credentials.json
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+
+# Claude Code メモリ（個人データ）
+.claude/memory/
+
+# 生成物
+diagrams/
